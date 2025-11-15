@@ -29,13 +29,13 @@ It delivers intense action, moral dilemmas, and the question: *What does it mean
 
 ---
 
-## 4. Why It’s Worth Watching  
+## Why It’s Worth Watching  
 > “Invincible takes the superhero genre and flips it — the consequences are real, the stakes are high.”  
 The series explores themes like identity, trust, power, and the cost of heroism. It doesn’t pull punches.
 
 ---
 
-## 8. Licensing & Credits  
+## Licensing & Credits  
 This repo is for **educational & fan-discussion use only**.  
 Comic characters © their respective creators/publishers. Series © Amazon Studios and creators.
 
